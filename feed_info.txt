@@ -1,2 +1,2 @@
 "feed_publisher_name","feed_publisher_url","feed_lang","feed_start_date","feed_end_date","feed_version"
-"熊本電鉄バス","http://www.kumamotodentetsu.co.jp/bus/select/","ja","20261129","20270304","20261129_20261201"
+"熊本電鉄バス","http://www.kumamotodentetsu.co.jp/bus/select/","ja","20261202","20270306","20261202_20261203"
